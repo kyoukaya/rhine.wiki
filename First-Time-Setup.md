@@ -32,5 +32,4 @@ Type in a certificate name and leave the credential use field as the default `VP
 ```
 16:06:12 proxy.go:151: INFO proxy server listening on 192.168.0.100:8080
 16:06:26 proxy.go:191: INFO User GL_14761010 logged in
-16:06:26 dispatch.go:81: INFO Discord RPC loaded.
 ```
